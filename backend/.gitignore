@@ -1,0 +1,18 @@
+# Environment variables
+.env
+instance/
+flask_output.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+*.db
+*.sqlite3
+
+# IDEs
+.idea/
+.vscode/
